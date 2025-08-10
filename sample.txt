@@ -1,0 +1,42 @@
+In our File Handling section you will learn how to open, read, write, and delete files.
+
+Python File Handling
+
+Python Database Handling
+In our database section you will learn how to access and work with MySQL and MongoDB databases:
+
+Python MySQL Tutorial
+
+Python MongoDB Tutorial
+
+Python Exercises
+Many chapters in this tutorial end with an exercise where you can check your level of knowledge.
+
+Exercise
+
+What is a correct way to declare a Python variable?
+
+
+ADVERTISEMENT
+Python Examples
+Learn by examples! This tutorial supplements all explanations with clarifying examples.
+
+
+Python Quiz
+Test your Python skills with a quiz.
+
+
+Track Your Progress
+Create a free W3Schools account and get access to more features and learning materials:
+
+CheckmarkView your completed tutorials, exercises, and quizzes
+CheckmarkKeep an eye on your progress and daily streaks
+CheckmarkSet goals and create learning paths
+CheckmarkCreate your own personal website
+
+Note: This is an optional feature. You can study at W3Schools without creating an account.
+
+Python Reference
+You will also find complete function and method references:
+
+Reference Overview
